@@ -1,0 +1,60 @@
+@import "tailwindcss";
+body{background:#f5f8fe;color:#112348;font:15px "Segoe UI",sans-serif}
+button,.logo,header,footer,.toolbar,small{display:flex;align-items:center;gap:10px}
+button{font-weight:600;cursor:pointer;padding:11px 14px;border-radius:11px;color:#2459cf;transition:background .15s}
+button:hover{background:#deebff}
+button svg,footer svg,small svg{width:19px;height:19px}
+aside{position:fixed;inset:0 auto 0 0;background:white;width:238px;padding:24px 16px;overflow:auto;border-right:1px solid #e6ecf6;z-index:3}
+.logo{font-size:23px;font-weight:800;letter-spacing:-.7px;padding-left:9px}
+.logo i,strong,.tile{display:grid;place-items:center;background:#255cf4;color:white;border-radius:13px;width:43px;height:43px}
+.logo small,h4,.hero p{font-size:11px;font-weight:700;letter-spacing:1.6px;color:#71829f;text-transform:uppercase}
+h4{margin:26px 12px 10px}
+aside button{color:#51617d;width:100%;margin-bottom:3px;gap:14px}
+.active{color:#2255ec;background:#eaf1ff}
+footer{margin:32px 10px;color:#617491;font-size:13px}
+main{margin-left:238px}
+header{background:white;border-bottom:1px solid #e4eafb;padding:17px 3%;gap:16px}
+strong{border-radius:100%;background:#dfebff;color:#254de1;width:36px;height:36px}
+h1,h2{font-size:21px;font-weight:700;letter-spacing:-.5px}
+article{padding:30px 3%;max-width:1450px;margin:auto}
+section,.card,.empty{background:white;border:1px solid #e1e9f5;border-radius:19px;padding:22px;box-shadow:0 4px 14px #18316c05}
+.hero{background:linear-gradient(112deg,#123aa6,#386eff);color:white;padding:36px 5%;display:flex;justify-content:space-between;align-items:center;overflow:hidden}
+.hero h2{font-size:clamp(30px,3.4vw,54px);line-height:1.08;letter-spacing:-1.6px;margin:17px 0 26px}
+.hero p{color:#c3ddff}
+.art{width:46%;transform:rotate(3deg)}
+.primary,.primary:hover{color:white;background:#225afa;padding:14px 20px}
+.hero button,.toolbar button:first-child,.preview button{background:white;color:#1c50d8}
+button:hover{filter:brightness(.96)}
+.card,.empty{width:100%;text-align:left;color:#142855;gap:18px}
+.tile{background:#dceaff;color:#245bec;font-size:20px;width:68px;height:60px}
+small,.empty{color:#657695;font-weight:400;font-size:14px;margin-top:6px}
+.empty{border:2px dashed #d6e0ef;justify-content:center;padding:35px}
+.cards{display:grid;gap:12px}
+.toolbar{justify-content:flex-end;margin-bottom:18px}
+.editor{display:grid;grid-template-columns:1fr 1.24fr .92fr;gap:16px}
+.editor>*{min-width:0}
+label{display:block;color:#405371;font-size:13px;font-weight:600;margin-top:16px}
+input,textarea,select{display:block;width:100%;min-width:0;border:1px solid #d5deef;border-radius:8px;padding:9px;font:14px "Segoe UI";margin-top:5px;color:#192f54;accent-color:#255bf4}
+input[type=color]{height:38px;padding:4px}
+section button{background:#e8efff}
+.correct{background:#087f60;color:white}
+.preview{display:flex;align-items:center;justify-content:center;flex-direction:column;background:#dee7f7;padding:15px;border-radius:18px}
+.preview button{font-size:13px;padding:8px}
+output{position:fixed;bottom:15px;right:20px;background:#10254c;color:white;padding:15px;border-radius:12px;pointer-events:none}
+.mobile{display:none}
+@media(max-width:1100px){aside{display:none;top:76px}.visible,.mobile{display:block}main{margin:0}}
+@media(max-width:800px){.editor{grid-template-columns:1fr}.hero{flex-direction:column;gap:24px}.art{width:90%}header span{display:none}strong{margin-left:auto}.toolbar{flex-wrap:wrap}.card{overflow-wrap:anywhere}.tile{flex-shrink:0}}
+button:disabled{opacity:.55;cursor:not-allowed}
+.composer{background:linear-gradient(120deg,#102d71,#244fc2);color:white;padding:clamp(20px,4vw,48px)}
+.composer p{letter-spacing:1.6px;font-size:12px;color:#c7ddff}
+.composer h2{font-size:clamp(25px,3vw,40px);margin:14px 0 20px}
+.composer textarea{background:white;border:0;padding:19px;font-size:18px;line-height:1.5;border-radius:16px;resize:vertical}
+.composer button{background:#ffffff1a;color:white}
+.composer button:hover{background:#ffffff30}
+.composer .primary{background:white;color:#1942a4}
+.composer small,.composer details{color:#d5e6ff;margin-top:16px;line-height:1.55}
+.composer summary{cursor:pointer}
+.composer [role=alert]{padding:14px;background:#fff2cf;color:#663411;border-radius:12px;margin-top:10px}
+.movies{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:18px}
+.movies video{width:100%;aspect-ratio:9/16;border-radius:12px;background:#10254c}
+.movies a{display:block;color:#235bef;font-weight:600;margin-top:12px}
